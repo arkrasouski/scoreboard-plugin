@@ -1,0 +1,5 @@
+name: scoreboard
+version: '1.0-SNAPSHOT'
+main: org.example.arortem.scoreboard.Scoreboard
+api-version: '1.21'
+softdepend: [spells]
